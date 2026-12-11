@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Zanta Booking | Find Your Stay in Zanzibar</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f7fa;
+            color: #263445;
+        }
+
+        header {
+            background: #12304A;
+            color: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 26px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+        }
+
+        .hero {
+            background: #1689C9;
+            color: white;
+            padding: 85px 8%;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .search-box {
+            background: white;
+            padding: 20px;
+            max-width: 700px;
+            margin: auto;
+            border-radius: 8px;
+        }
+
+        .search-box input {
+            padding: 13px;
+            width: 65%;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        button {
+            padding: 13px 22px;
+            background: #18B6A4;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .hotels {
+            padding: 55px 8%;
+        }
+
+        .hotels h2 {
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .hotel-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 22px;
+        }
+
+        .hotel {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        .hotel img {
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+        }
+
+        .hotel-info {
+            padding: 18px;
+        }
+
+        .hotel-info h3 {
+            margin-bottom: 10px;
+        }
+
+        .hotel-info p {
+            margin-bottom: 15px;
+            color: #667788;
+        }
+
+        footer {
+            background: #12304A;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ZANTA BOOKING</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#hotels">Hotels</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h2>Discover Your Stay in Zanzibar</h2>
+
+        <p>Find comfortable accommodation for your next Zanzibar trip.</p>
+
+        <div class="search-box">
+            <input type="text" placeholder="Where do you want to stay?">
+            <button>Search</button>
+        </div>
+    </section>
+
+    <section class="hotels" id="hotels">
+
+        <h2>Explore Popular Stays</h2>
+
+        <div class="hotel-container">
+
+            <div class="hotel">
+                <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600"
+                alt="Hotel swimming pool">
+
+                <div class="hotel-info">
+                    <h3>Ocean View Resort</h3>
+                    <p>Kiwengwa, Zanzibar</p>
+                    <button>View Details</button>
+                </div>
+            </div>
+
+            <div class="hotel">
+                <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600"
+                alt="Luxury hotel">
+
+                <div class="hotel-info">
+                    <h3>Paradise Beach Hotel</h3>
+                    <p>Nungwi, Zanzibar</p>
+                    <button>View Details</button>
+                </div>
+            </div>
+
+            <div class="hotel">
+                <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=600"
+                alt="Hotel accommodation">
+
+                <div class="hotel-info">
+                    <h3>Zanzibar Luxury Stay</h3>
+                    <p>Paje, Zanzibar</p>
+                    <button>View Details</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>© 2026 Zanta Booking - Practical Lab Project</p>
+    </footer>
+
+</body>
+</html>
